@@ -105,7 +105,7 @@ The Access-Control-Allow-Origin: * header allows cross-origin browser clients to
 
 MIT License
 
-Copyright (c) 2025 [Cloud Commerical Holdings LLC]
+Copyright (c) 2025 [Cloud Commercial Holdings LLC]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
